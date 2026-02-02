@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","10347","Validate Sign out Functionality","","2026-02-02","passed","2026-02-02","","","",""
+"","6189","Validate Input Credentials","","2026-02-02","passed","2026-02-02","","","",""
+"","5811","Validate Submit button","","2026-02-02","passed","2026-02-02","","","",""
+"","7408","Successful Login","","2026-02-02","passed","2026-02-02","","","",""
+"","6554","Unsuccessful Login","","2026-02-02","passed","2026-02-02","","","",""
